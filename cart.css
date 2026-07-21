@@ -1,0 +1,308 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Georgia, serif;
+}
+
+body{
+    background:#8d0606;
+}
+/* HEADER */
+header{
+    background-color: rgb(222, 3, 3);
+}
+
+/* Navigation Bar */
+nav{
+    background: #d40606;
+    height: 100px;
+    width: 100%;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.navigation img{
+    height: 90px;
+    width: 150px;
+    object-fit: contain;
+}
+
+.navigation ul{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navigation ul li{
+    margin-top: 10px;
+}
+
+.navigation ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navigation ul li a i{
+    margin-right: 8px;
+}
+
+.navigation ul li a:hover{
+    color: red;
+}
+
+/* Login Button */
+.navigation ul li:last-child a{
+    background: red;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.navigation ul li:last-child a:hover{
+    background: darkred;
+    color: white;
+}
+
+.navigation{
+    background:rgb(181, 6, 6);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 40px;
+}
+
+.navigation ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navigation ul li a{
+    color:white;
+    font-size:24px;
+    text-decoration:none;
+}
+
+/* CART */
+
+.cart{
+    width:95%;
+    margin:30px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0 15px;
+}
+
+th{
+    background:red;
+    color:white;
+    padding:18px;
+    border-radius:15px;
+    font-size:24px;
+}
+
+td{
+    background:#f11e1e;
+    padding:20px;
+    text-align:center;
+    vertical-align:middle;
+    border-top:2px solid black;
+    border-bottom:2px solid black;
+}
+
+tr td:first-child{
+    border-left:2px solid black;
+    border-radius:20px 0 0 20px;
+}
+
+tr td:last-child{
+    border-right:2px solid black;
+    border-radius:0 20px 20px 0;
+}
+
+/* ITEM COLUMN */
+
+td:first-child{
+    text-align:left;
+}
+
+td:first-child img{
+    width:180px;
+    height:140px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid white;
+    margin-right:20px;
+}
+
+td:first-child{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+td h3{
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+td p{
+    color:#444;
+    max-width:500px;
+    line-height:1.6;
+}
+
+/* PRICE */
+
+td:nth-child(2),
+td:nth-child(4){
+    font-size:32px;
+    font-weight:bold;
+}
+
+/* QUANTITY BUTTONS */
+
+.quantity,
+td button{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:25px;
+    background:red;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:2px 3px 5px rgba(0,0,0,0.4);
+}
+
+td:nth-child(3){
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* REMOVE BUTTON */
+
+td:last-child{
+    font-size:18px;
+    color:red;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* GRAND TOTAL */
+
+tr:nth-last-child(2) td{
+    background:transparent;
+    border:none;
+    font-size:30px;
+    font-weight:bold;
+}
+
+tr:nth-last-child(2) td:first-child{
+    justify-content:center;
+}
+
+/* PLACE ORDER */
+
+tr:last-child td{
+    background:transparent;
+    border:none;
+}
+
+tr:last-child button{
+    width:250px;
+    height:55px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:20px;
+    cursor:pointer;
+    box-shadow:3px 4px 8px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:50px;
+}
+
+footer li{
+    list-style:none;
+}
+footer{
+    background-color: #000;
+    color: white;
+    padding-top: 30px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px 40px;
+}
+
+.footer-section{
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.footer-section h2,
+.footer-section h3{
+    margin-bottom: 15px;
+}
+
+.footer-section h2 span{
+    color: red;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li{
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a,
+.social-icons a{
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-icons i{
+    margin-right: 8px;
+}
+
+.footer-bottom{
+    text-align: center;
+    border-top: 1px solid #222;
+    padding: 15px;
+    font-size: 14px;
+}
